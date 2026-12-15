@@ -32,7 +32,7 @@ google-cloud-secret-manager==2.25.0
 # Security & Cryptography
 cryptography==50.0.2
 bcrypt==4.2.1
-filelock==4.2.1  # Patched CVE-2026-22701 and later filelock advisories
+filelock==4.3.0  # Patched CVE-2026-22701 and later filelock advisories
 
 # HTTP Requests
 requests==2.33.0
