@@ -22,7 +22,7 @@
     "three": "^0.162.0",
     "@react-three/fiber": "^8.17.10",
     "@react-three/drei": "^9.114.4",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "swr": "^2.2.5",
     "zustand": "^4.5.0",
     "date-fns": "^3.3.1",
